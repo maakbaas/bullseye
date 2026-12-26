@@ -35,7 +35,7 @@ use crate::state;
 use crate::sync::LockExt;
 
 /// The longest delay: 24 hours.
-pub const MAX_DELAY: u64 = 24 * 3600;
+pub const MAX_DELAY: u64 = 30 * 24 * 3600;
 
 /// OWASP's 2023 figure for PBKDF2-HMAC-SHA256.
 const ROUNDS: u32 = 600_000;
